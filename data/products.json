@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Mouse",
+    "slug": "wireless-mouse",
+    "description": "Ergonomic Bluetooth Mouse",
+    "price": 799,
+    "category": "Accessories",
+    "inventory": 12,
+    "lastUpdated": "2025-10-30T00:00:00Z"
+  },
+  {
+    "id": "2",
+    "name": "Mechanical Keyboard",
+    "slug": "mechanical-keyboard",
+    "description": "RGB Backlit Mechanical Keyboard",
+    "price": 2499,
+    "category": "Accessories",
+    "inventory": 4,
+    "lastUpdated": "2025-10-30T00:00:00Z"
+  }
+]
